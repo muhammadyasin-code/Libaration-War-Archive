@@ -1,0 +1,99 @@
+body {
+    background-color: rgba(122, 122, 122, 0.500) !important;
+}
+
+/* Banner */
+.home-banner {
+    min-height: 70vh;
+    background-image: url(images/banner1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    align-content: center;
+}
+
+.content {
+    background-color: #ff000099;
+    border-radius: 10px;
+    backdrop-filter: blur(4px);
+}
+
+.content button:hover {
+    background-color: white;
+    color: green;
+    border: 1px solid green;
+}
+
+/* Documents */
+.card-body {
+    background-color: rgba(255, 255, 255, 0.500);
+}
+
+.card-body:hover {
+    background-color: rgba(255, 0, 0, 0.500);
+    color: green;
+}
+
+.card-body a:hover {
+    background-color: green;
+    color: red;
+    border: 1px solid rgb(0, 0, 0);
+}
+
+/* Photographs */
+.photographs .card {
+    box-shadow: 1px 0px 8px 3px green;
+    transition: 0.4s;
+}
+
+.photographs .card:hover {
+    box-shadow: 1px 0px 8px 3px red;
+}
+
+/* Contact Form */
+.contact-container {
+    width: 800px;
+    background: white;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 15px;
+    width: 100%;
+    background: green;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgba(255, 0, 0, 0.500);
+    color: green;
+}
+
+.contact-info {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+#status {
+    margin-top: 10px;
+    font-weight: bold;
+    color: green;
+}
